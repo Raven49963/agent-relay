@@ -1,0 +1,28 @@
+{
+  "name": "agent-relay",
+  "version": "0.3.0",
+  "description": "Route coding tasks across Antigravity, Codex, Claude Code and OpenCode based on reported quotas. Review handoffs and verification results in an MCP dashboard.",
+  "type": "module",
+  "bin": {
+    "agent-relay": "./bin/relay.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:ui": "node scripts/build-ui.mjs",
+    "sync:plugin": "node scripts/sync-plugin.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.2.0",
+    "esbuild": "^0.28.2"
+  },
+  "author": "Raven49963",
+  "license": "MIT",
+  "homepage": "https://github.com/Raven49963/agent-relay",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Raven49963/agent-relay.git"
+  }
+}

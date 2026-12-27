@@ -1,0 +1,15 @@
+{
+  "name": "agent-relay",
+  "displayName": "Agent Relay",
+  "description": "Route coding tasks across Antigravity, Codex, Claude Code and OpenCode based on reported quotas. Review handoffs and verification results in an MCP dashboard.",
+  "version": "0.3.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Agent Relay dashboard and show the available quota windows",
+    "Break this feature into a .relay/ atomic task DAG with per-task model and reasoning effort settings",
+    "Run one quota-gated relay turn on my active repository and verify the Gatekeeper report"
+  ],
+  "author": "Raven49963",
+  "homepage": "https://github.com/Raven49963/agent-relay",
+  "repository": "https://github.com/Raven49963/agent-relay"
+}
